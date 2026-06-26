@@ -37,7 +37,7 @@ flutter pub get
 flutter run
 ```
 
-## Author
+## Developer
 **Muhammad Danish**  
 GitHub: [@M-danish05](https://github.com/M-danish05)
 
